@@ -1,5 +1,4 @@
 # Elev8
 ![Screenshot](Elev8.png)
 
-Turns a Wavefront OBJ object into a PNG heightmap for terrain editor apps like Heightmap Studio, projected along the X, Y, or Z axis.
-
+Convert Wavefront .obj models into PNG heightmaps projected along the X, Y, or Z axis—ready for terrain editors like Heightmap Studio.
