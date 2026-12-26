@@ -1,2 +1,2 @@
 # Elev8
-Save a Wavefront object as a PNG height map
+Turns a Wavefront OBJ object into a PNG heightmap, projected along the X, Y, or Z axis.
